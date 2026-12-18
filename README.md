@@ -40,13 +40,15 @@ directly. Thirty days is a small sample: a difference of two or three days in a 
 variation.
 
 **The forecast.** The global models' Christmas Day maximum at each city's station, as issued, from Open-Meteo:
-ECMWF IFS, NOAA GFS and the Bureau's ACCESS-G where its range reaches 25 December. It is shown as issued, with its time,
-and is not our forecast. Forecasts change; check the Bureau of Meteorology on the day.
+ECMWF IFS and NOAA GFS. The file in `data/` was fetched on 18 December 2026 at 3:47 pm AEDT, 7 days before Christmas.
+The script also asks for the Bureau's ACCESS-G, but Open-Meteo has served no run of it since June 2025, so it is
+recorded under `not_served`. The forecast is shown as issued, with its time, and is not our forecast. Forecasts change;
+check the Bureau of Meteorology on the day.
 
 ## Sources and licences
 
 - Bureau of Meteorology, ACORN-SAT v2.7 daily maximum temperature, CC BY 4.0.
-- Forecast: Open-Meteo (open-meteo.com), CC BY 4.0, from the ECMWF, NOAA and Bureau of Meteorology models.
+- Forecast: Open-Meteo (open-meteo.com), CC BY 4.0, from the ECMWF IFS (CC BY 4.0) and NOAA GFS (public domain) models.
 - The data here is released under CC BY 4.0, crediting the Bureau of Meteorology and Open-Meteo. The code is MIT.
 
 Made in [Plotlay](https://www.getplotlay.com/showcase/hot-christmas/).
