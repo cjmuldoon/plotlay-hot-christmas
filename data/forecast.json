@@ -1,179 +1,304 @@
 {
- "issued_utc": "2026-12-18T04:47:47Z",
+ "issued_utc": "2026-12-18T05:10:56Z",
  "day": "2026-12-25",
- "source": "Open-Meteo forecast API (CC BY 4.0)",
+ "kind": "ensemble",
+ "source": "Open-Meteo ensemble API (CC BY 4.0)",
  "models": {
-  "ecmwf_ifs025": "ECMWF IFS",
-  "gfs_seamless": "NOAA GFS",
-  "bom_access_global": "BoM ACCESS-G"
+  "ecmwf_ifs025": "ECMWF ensemble",
+  "gfs025": "GFS ensemble"
  },
- "not_served": [
-  "BoM ACCESS-G"
- ],
+ "method": "Each run's highest hourly temperature on the day, local time; median and 10th to 90th percentile across the runs.",
  "latest_runs_utc": {
-  "ECMWF IFS": "2026-12-17T18:00Z",
-  "NOAA GFS": "2026-12-17T18:00Z",
-  "BoM ACCESS-G": "2025-06-26T18:00Z"
+  "ECMWF ensemble": "2026-12-17T18:00Z",
+  "GFS ensemble": "2026-12-17T18:00Z"
  },
  "cities": [
   {
    "city": "Sydney",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 20.8,
-     "hotter_than": 6,
-     "of": 116
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 20.5,
+     "median": 22.9,
+     "p90": 29.5,
+     "lowest": 19.7,
+     "highest": 35.5,
+     "median_hotter_than": 21,
+     "of": 116,
+     "grid": [
+      -33.75,
+      151.25
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 27.2,
-     "hotter_than": 61,
-     "of": 116
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 20.7,
+     "median": 23.3,
+     "p90": 30.3,
+     "lowest": 19.3,
+     "highest": 32.1,
+     "median_hotter_than": 23,
+     "of": 116,
+     "grid": [
+      -33.75,
+      151.25
+     ]
     }
    },
-   "low": 20.8,
-   "high": 27.2,
    "not_yet": []
   },
   {
    "city": "Melbourne",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 17.3,
-     "hotter_than": 7,
-     "of": 116
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 17.3,
+     "median": 20.3,
+     "p90": 29.9,
+     "lowest": 15.5,
+     "highest": 37.3,
+     "median_hotter_than": 35,
+     "of": 116,
+     "grid": [
+      -37.75,
+      145.0
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 30.1,
-     "hotter_than": 88,
-     "of": 116
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 21.4,
+     "median": 25.3,
+     "p90": 35.0,
+     "lowest": 20.0,
+     "highest": 37.2,
+     "median_hotter_than": 62,
+     "of": 116,
+     "grid": [
+      -37.75,
+      145.0
+     ]
     }
    },
-   "low": 17.3,
-   "high": 30.1,
    "not_yet": []
   },
   {
    "city": "Brisbane",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 29.4,
-     "hotter_than": 52,
-     "of": 77
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 25.6,
+     "median": 27.3,
+     "p90": 28.6,
+     "lowest": 23.8,
+     "highest": 29.6,
+     "median_hotter_than": 15,
+     "of": 77,
+     "grid": [
+      -27.5,
+      153.0
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 30.0,
-     "hotter_than": 59,
-     "of": 77
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 26.0,
+     "median": 29.8,
+     "p90": 31.6,
+     "lowest": 24.7,
+     "highest": 33.0,
+     "median_hotter_than": 56,
+     "of": 77,
+     "grid": [
+      -27.5,
+      153.0
+     ]
     }
    },
-   "low": 29.4,
-   "high": 30.0,
    "not_yet": []
   },
   {
    "city": "Perth",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 41.3,
-     "hotter_than": 114,
-     "of": 116
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 33.5,
+     "median": 37.9,
+     "p90": 41.3,
+     "lowest": 29.9,
+     "highest": 43.8,
+     "median_hotter_than": 103,
+     "of": 116,
+     "grid": [
+      -32.0,
+      116.0
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 39.4,
-     "hotter_than": 108,
-     "of": 116
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 34.6,
+     "median": 38.1,
+     "p90": 41.7,
+     "lowest": 28.1,
+     "highest": 42.5,
+     "median_hotter_than": 103,
+     "of": 116,
+     "grid": [
+      -32.0,
+      116.0
+     ]
     }
    },
-   "low": 39.4,
-   "high": 41.3,
    "not_yet": []
   },
   {
    "city": "Adelaide",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 22.6,
-     "hotter_than": 28,
-     "of": 116
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 20.5,
+     "median": 23.3,
+     "p90": 28.5,
+     "lowest": 17.1,
+     "highest": 33.1,
+     "median_hotter_than": 36,
+     "of": 116,
+     "grid": [
+      -35.0,
+      138.75
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 26.2,
-     "hotter_than": 60,
-     "of": 116
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 22.3,
+     "median": 25.4,
+     "p90": 29.5,
+     "lowest": 21.6,
+     "highest": 35.0,
+     "median_hotter_than": 57,
+     "of": 116,
+     "grid": [
+      -35.0,
+      138.5
+     ]
     }
    },
-   "low": 22.6,
-   "high": 26.2,
    "not_yet": []
   },
   {
    "city": "Hobart",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 19.4,
-     "hotter_than": 33,
-     "of": 108
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 15.8,
+     "median": 18.3,
+     "p90": 23.1,
+     "lowest": 14.3,
+     "highest": 26.1,
+     "median_hotter_than": 27,
+     "of": 108,
+     "grid": [
+      -43.0,
+      147.25
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 25.3,
-     "hotter_than": 89,
-     "of": 108
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 16.7,
+     "median": 19.2,
+     "p90": 21.8,
+     "lowest": 15.5,
+     "highest": 23.2,
+     "median_hotter_than": 33,
+     "of": 108,
+     "grid": [
+      -43.0,
+      147.25
+     ]
     }
    },
-   "low": 19.4,
-   "high": 25.3,
    "not_yet": []
   },
   {
    "city": "Darwin",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 33.5,
-     "hotter_than": 87,
-     "of": 116
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 27.5,
+     "median": 29.8,
+     "p90": 32.5,
+     "lowest": 26.4,
+     "highest": 33.8,
+     "median_hotter_than": 13,
+     "of": 116,
+     "grid": [
+      -12.5,
+      131.0
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 26.3,
-     "hotter_than": 1,
-     "of": 116
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 27.0,
+     "median": 31.0,
+     "p90": 34.4,
+     "lowest": 24.6,
+     "highest": 35.5,
+     "median_hotter_than": 31,
+     "of": 116,
+     "grid": [
+      -12.5,
+      131.0
+     ]
     }
    },
-   "low": 26.3,
-   "high": 33.5,
    "not_yet": []
   },
   {
    "city": "Canberra",
    "models": {
     "ecmwf_ifs025": {
-     "model": "ECMWF IFS",
-     "max_c": 21.7,
-     "hotter_than": 19,
-     "of": 110
+     "model": "ECMWF ensemble",
+     "runs": 51,
+     "p10": 19.6,
+     "median": 24.4,
+     "p90": 30.6,
+     "lowest": 17.9,
+     "highest": 36.2,
+     "median_hotter_than": 32,
+     "of": 110,
+     "grid": [
+      -35.25,
+      149.25
+     ]
     },
-    "gfs_seamless": {
-     "model": "NOAA GFS",
-     "max_c": 34.9,
-     "hotter_than": 106,
-     "of": 110
+    "gfs025": {
+     "model": "GFS ensemble",
+     "runs": 31,
+     "p10": 19.3,
+     "median": 27.9,
+     "p90": 35.4,
+     "lowest": 15.1,
+     "highest": 38.0,
+     "median_hotter_than": 55,
+     "of": 110,
+     "grid": [
+      -35.25,
+      149.25
+     ]
     }
    },
-   "low": 21.7,
-   "high": 34.9,
    "not_yet": []
   }
  ]
